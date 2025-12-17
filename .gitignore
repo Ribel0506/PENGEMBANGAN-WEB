@@ -1,0 +1,22 @@
+# Node.js dependencies
+
+node_modules/
+
+
+
+# Package manager lock files
+
+package-lock.json
+
+yarn.lock
+
+pnml-lock.yaml
+.vscode/
+
+
+
+
+
+# Session store (jika menggunakan express-session)
+
+sessions/
